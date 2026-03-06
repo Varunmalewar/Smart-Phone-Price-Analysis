@@ -1,4 +1,4 @@
-# Smartphone Market Analysis — India (2024)
+# Smartphone Market Analysis — India (2026)
 
 An end-to-end data science project where I scraped 980+ smartphone listings from Smartprix, cleaned the raw data through two rounds of preprocessing, and performed exploratory data analysis to uncover pricing, specification, and brand trends in the Indian smartphone market.
 
