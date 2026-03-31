@@ -7,6 +7,7 @@ An end-to-end data science project where I scraped 980+ smartphone listings from
 ## Table of Contents
 
 - [Project Overview](#project-overview)
+- [Live App](#live-app)
 - [Key Highlights](#key-highlights)
 - [Project Structure](#project-structure)
 - [Dataset Description](#dataset-description)
@@ -29,6 +30,14 @@ India's smartphone market is one of the most competitive in the world, with hund
 - Are there any hidden patterns that separate highly-rated phones from the rest?
 
 The entire pipeline — scraping, cleaning, and analysis — is documented in the notebooks so anyone can follow along or extend the work.
+
+---
+
+## Live App
+
+Explore the interactive Streamlit app here:
+
+https://varunmalewar-smartphone-eda-app-lbnav3.streamlit.app/
 
 ---
 
